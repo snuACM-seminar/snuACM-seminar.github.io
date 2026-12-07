@@ -11,6 +11,8 @@ The SNU Applied and Computational Mathematics seminar brings together researcher
 
 ## Announcement
 
+The Fall 2026 ACM seminar series has come to a successful close. <br>
+We wish you all finish this semester on high note and have a meaningful winter break.
 
 ## Upcoming Seminar
 
